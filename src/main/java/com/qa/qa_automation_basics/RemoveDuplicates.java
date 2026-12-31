@@ -1,6 +1,7 @@
 package com.qa.qa_automation_basics;
 
-import java.util.HashSet;
+//import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.Scanner;
 
 public class RemoveDuplicates {
@@ -11,7 +12,7 @@ public class RemoveDuplicates {
 		System.out.println("Enter a string which duplicates you want to remove:");
 		String str=sc.nextLine();
 		
-		HashSet<Character> set=new HashSet<>();
+		LinkedHashSet<Character> set=new LinkedHashSet<>();
 		StringBuilder result=new StringBuilder();
 		if(str==null||str.trim().isEmpty()) {
 			System.out.println("please enter valid text.");
